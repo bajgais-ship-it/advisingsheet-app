@@ -6,6 +6,8 @@ st.write(
 )
 import streamlit as st
 import pandas as pd
+pip install streamlit pandas openpyxl
+streamlit run advising_sheet.py
 
 # -----------------------
 # Clarkson Theme Setup
